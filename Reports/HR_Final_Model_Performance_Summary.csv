@@ -1,0 +1,2 @@
+Model,Dataset,Optimized_Threshold,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Random Forest,IBM HR Analytics Employee Attrition,0.4828,0.8401,0.5,0.5319,0.5155,0.8029

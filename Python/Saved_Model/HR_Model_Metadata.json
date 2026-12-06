@@ -1,0 +1,9 @@
+{
+    "model_name": "Random Forest",
+    "prediction_threshold": 0.48284219056084365,
+    "accuracy": 0.8401360544217688,
+    "precision": 0.5,
+    "recall": 0.46808510638297873,
+    "f1_score": 0.4835164835164835,
+    "roc_auc": 0.7901628047204754
+}

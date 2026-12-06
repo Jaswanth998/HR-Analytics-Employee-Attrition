@@ -1,0 +1,23 @@
+=================================================================
+HR ANALYTICS - FINAL MODEL PERFORMANCE REPORT
+=================================================================
+
+Report Date: 2026-12-04
+Dataset: IBM HR Analytics Employee Attrition
+Selected Model: Random Forest
+
+MODEL PERFORMANCE
+----------------------------------------
+Model: Random Forest
+Dataset: IBM HR Analytics Employee Attrition
+Optimized_Threshold: 0.4828
+Accuracy: 0.8401
+Precision: 0.5
+Recall: 0.5319
+F1_Score: 0.5155
+ROC_AUC: 0.8029
+
+CONCLUSION
+----------------------------------------
+The optimized Random Forest model achieved 84.01% accuracy and 53.19% recall for the employee attrition class.
+The model provides useful predictive signals, but should not be treated as a definitive assessment of employee intentions.
